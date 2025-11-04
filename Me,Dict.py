@@ -1,0 +1,2 @@
+my_dict={"Name": "Dheera", "Age": 11, "DOB": "15 April, 2014", "Birth place": "Faridabad", "Fav colour": "Red and black", "Least fav colour": "Brown", "Hobbies": "Keyboard, coding, drawing, writing, singing"}
+print(my_dict)
